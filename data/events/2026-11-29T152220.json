@@ -1,0 +1,76 @@
+{
+ "ts": "2026-11-29T152220",
+ "events": [
+  {
+   "type": "REMOVED",
+   "model": "moonshotai/kimi-k2",
+   "name": "MoonshotAI: Kimi K2 0711",
+   "in": 0.57,
+   "out": 2.3
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "moonshotai/kimi-k3.1-pro",
+   "name": "MoonshotAI: Kimi K3.1 Pro",
+   "side": "in",
+   "old": 0.2403,
+   "new": 0.253,
+   "pct": 5.29
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "moonshotai/kimi-k3.1-pro",
+   "name": "MoonshotAI: Kimi K3.1 Pro",
+   "side": "out",
+   "old": 8.4023,
+   "new": 8.8,
+   "pct": 4.73
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "name": "NVIDIA: Nemotron 3 Ultra",
+   "side": "out",
+   "old": 2.2,
+   "new": 2.15,
+   "pct": -2.27
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "openai/gpt-oss-20b",
+   "name": "OpenAI: gpt-oss-20b",
+   "side": "in",
+   "old": 0.03,
+   "new": 0.075,
+   "pct": 150.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "openai/gpt-oss-20b",
+   "name": "OpenAI: gpt-oss-20b",
+   "side": "out",
+   "old": 0.13,
+   "new": 0.3,
+   "pct": 130.77
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "side": "in",
+   "old": 0.077,
+   "new": 0.078,
+   "pct": 1.3
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "side": "out",
+   "old": 0.113,
+   "new": 0.114,
+   "pct": 0.88
+  }
+ ],
+ "impacto": null
+}
