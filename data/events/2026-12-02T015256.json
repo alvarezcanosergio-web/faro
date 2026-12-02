@@ -1,0 +1,585 @@
+{
+ "ts": "2026-12-02T015256",
+ "events": [
+  {
+   "type": "NEW_MODEL",
+   "model": "amazon/ergo-1.0",
+   "name": "Amazon Ergo",
+   "in": 1.0,
+   "out": 3.0,
+   "ctx": 1048576
+  },
+  {
+   "type": "NEW_MODEL",
+   "model": "scaledown/toolcall:free",
+   "name": "ScaleDown: Toolcall (free)",
+   "in": 0.0,
+   "out": 0.0,
+   "ctx": 1000000
+  },
+  {
+   "type": "NEW_MODEL",
+   "model": "~google/gemini-carbon-latest",
+   "name": "Google: Gemini Carbon Latest",
+   "in": 4.0,
+   "out": 20.0,
+   "ctx": 1048576
+  },
+  {
+   "type": "NEW_MODEL",
+   "model": "~google/gemini-hydrogen-latest",
+   "name": "Google: Gemini Hydrogen Latest",
+   "in": 1.5,
+   "out": 7.5,
+   "ctx": 1048576
+  },
+  {
+   "type": "NEW_MODEL",
+   "model": "~google/gemini-neon-latest",
+   "name": "Google: Gemini Neon Latest",
+   "in": 3.0,
+   "out": 15.0,
+   "ctx": 1048576
+  },
+  {
+   "type": "REMOVED",
+   "model": "google/gemini-2.5-flash",
+   "name": "Google: Gemini 2.5 Flash",
+   "in": 0.3,
+   "out": 2.5
+  },
+  {
+   "type": "REMOVED",
+   "model": "google/gemini-2.5-pro",
+   "name": "Google: Gemini 2.5 Pro",
+   "in": 1.25,
+   "out": 10.0
+  },
+  {
+   "type": "REMOVED",
+   "model": "openai/gpt-5-image-mini",
+   "name": "OpenAI: GPT-5 Image Mini",
+   "in": 2.5,
+   "out": 2.0
+  },
+  {
+   "type": "REMOVED",
+   "model": "particle-ai/particle-1:free",
+   "name": "Particle AI: Particle-1 (free)",
+   "in": 0.0,
+   "out": 0.0
+  },
+  {
+   "type": "REMOVED",
+   "model": "sao10k/l3.1-euryale-70b",
+   "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
+   "in": 0.85,
+   "out": 0.85
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "deepseek/deepseek-v4-flash",
+   "name": "DeepSeek: DeepSeek V4 Flash 0423",
+   "side": "in",
+   "old": 0.09,
+   "new": 0.12,
+   "pct": 33.33
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "deepseek/deepseek-v4-flash",
+   "name": "DeepSeek: DeepSeek V4 Flash 0423",
+   "side": "out",
+   "old": 0.18,
+   "new": 0.17,
+   "pct": -5.56
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "side": "in",
+   "old": 0.73698,
+   "new": 0.75386,
+   "pct": 2.29
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "deepseek/deepseek-v4-pro-0813",
+   "name": "DeepSeek: DeepSeek V4 Pro 0813",
+   "side": "in",
+   "old": 0.0999,
+   "new": 0.111,
+   "pct": 11.11
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "deepseek/deepseek-v4-pro-0813",
+   "name": "DeepSeek: DeepSeek V4 Pro 0813",
+   "side": "out",
+   "old": 5.0,
+   "new": 4.3,
+   "pct": -14.0
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "side": "in",
+   "old": 0.15,
+   "new": 0.02,
+   "pct": -86.67
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "side": "out",
+   "old": 0.6,
+   "new": 0.2,
+   "pct": -66.67
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "google/gemini-4-argon",
+   "name": "Google: Gemini 4 Argon",
+   "side": "in",
+   "old": 2.0,
+   "new": 4.0,
+   "pct": 100.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "google/gemini-4-argon",
+   "name": "Google: Gemini 4 Argon",
+   "side": "out",
+   "old": 10.0,
+   "new": 20.0,
+   "pct": 100.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "google/gemini-4-argon:batch",
+   "name": "Google: Gemini 4 Argon (batch)",
+   "side": "in",
+   "old": 1.0,
+   "new": 2.0,
+   "pct": 100.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "google/gemini-4-argon:batch",
+   "name": "Google: Gemini 4 Argon (batch)",
+   "side": "out",
+   "old": 5.0,
+   "new": 10.0,
+   "pct": 100.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "google/gemini-4-carbon",
+   "name": "Google: Gemini 4 Carbon",
+   "side": "in",
+   "old": 2.0,
+   "new": 4.0,
+   "pct": 100.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "google/gemini-4-carbon",
+   "name": "Google: Gemini 4 Carbon",
+   "side": "out",
+   "old": 10.0,
+   "new": 20.0,
+   "pct": 100.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "google/gemini-4-carbon:batch",
+   "name": "Google: Gemini 4 Carbon (batch)",
+   "side": "in",
+   "old": 1.0,
+   "new": 2.0,
+   "pct": 100.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "google/gemini-4-carbon:batch",
+   "name": "Google: Gemini 4 Carbon (batch)",
+   "side": "out",
+   "old": 5.0,
+   "new": 10.0,
+   "pct": 100.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "google/gemma-3-27b-it",
+   "name": "Google: Gemma 3 27B",
+   "side": "out",
+   "old": 0.16,
+   "new": 0.45,
+   "pct": 181.25
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "google/gemma-3-4b-it",
+   "name": "Google: Gemma 3 4B",
+   "side": "in",
+   "old": 0.04,
+   "new": 0.05,
+   "pct": 25.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "google/gemma-3-4b-it",
+   "name": "Google: Gemma 3 4B",
+   "side": "out",
+   "old": 0.05,
+   "new": 0.1,
+   "pct": 100.0
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "side": "in",
+   "old": 0.09,
+   "new": 0.0765,
+   "pct": -15.0
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "side": "out",
+   "old": 0.3,
+   "new": 0.255,
+   "pct": -15.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "minimax/minimax-m3.1-flash",
+   "name": "MiniMax: MiniMax M3.1 Flash",
+   "side": "in",
+   "old": 0.075,
+   "new": 0.15,
+   "pct": 100.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "minimax/minimax-m3.1-flash",
+   "name": "MiniMax: MiniMax M3.1 Flash",
+   "side": "out",
+   "old": 0.3,
+   "new": 0.6,
+   "pct": 100.0
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "nvidia/nemotron-3.5-lightning",
+   "name": "NVIDIA: Nemotron 3.5 Lightning",
+   "side": "in",
+   "old": 0.07,
+   "new": 0.05,
+   "pct": -28.57
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "nvidia/nemotron-3.5-lightning",
+   "name": "NVIDIA: Nemotron 3.5 Lightning",
+   "side": "out",
+   "old": 0.2,
+   "new": 0.16,
+   "pct": -20.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "nvidia/nemotron-3.5-super-vl",
+   "name": "NVIDIA: Nemotron 3.5 Super VL",
+   "side": "out",
+   "old": 0.45,
+   "new": 0.47,
+   "pct": 4.44
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "openai/gpt-5.6-sol",
+   "name": "OpenAI: GPT-5.6 Sol",
+   "side": "in",
+   "old": 4.0,
+   "new": 5.0,
+   "pct": 25.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "openai/gpt-5.6-sol",
+   "name": "OpenAI: GPT-5.6 Sol",
+   "side": "out",
+   "old": 20.0,
+   "new": 30.0,
+   "pct": 50.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "openai/gpt-5.6-sol-pro",
+   "name": "OpenAI: GPT-5.6 Sol Pro",
+   "side": "in",
+   "old": 4.0,
+   "new": 5.0,
+   "pct": 25.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "openai/gpt-5.6-sol-pro",
+   "name": "OpenAI: GPT-5.6 Sol Pro",
+   "side": "out",
+   "old": 20.0,
+   "new": 30.0,
+   "pct": 50.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "openai/gpt-5.6-sol-pro:batch",
+   "name": "OpenAI: GPT-5.6 Sol Pro (batch)",
+   "side": "in",
+   "old": 2.0,
+   "new": 2.5,
+   "pct": 25.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "openai/gpt-5.6-sol-pro:batch",
+   "name": "OpenAI: GPT-5.6 Sol Pro (batch)",
+   "side": "out",
+   "old": 10.0,
+   "new": 15.0,
+   "pct": 50.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "openai/gpt-5.6-sol:batch",
+   "name": "OpenAI: GPT-5.6 Sol (batch)",
+   "side": "in",
+   "old": 2.0,
+   "new": 2.5,
+   "pct": 25.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "openai/gpt-5.6-sol:batch",
+   "name": "OpenAI: GPT-5.6 Sol (batch)",
+   "side": "out",
+   "old": 10.0,
+   "new": 15.0,
+   "pct": 50.0
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "openai/gpt-oss-120b",
+   "name": "OpenAI: gpt-oss-120b",
+   "side": "in",
+   "old": 0.05,
+   "new": 0.03,
+   "pct": -40.0
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "openai/gpt-oss-120b",
+   "name": "OpenAI: gpt-oss-120b",
+   "side": "out",
+   "old": 0.25,
+   "new": 0.187,
+   "pct": -25.2
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "openai/gpt-oss-20b",
+   "name": "OpenAI: gpt-oss-20b",
+   "side": "in",
+   "old": 0.075,
+   "new": 0.17,
+   "pct": 126.67
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "openai/gpt-oss-20b",
+   "name": "OpenAI: gpt-oss-20b",
+   "side": "out",
+   "old": 0.3,
+   "new": 0.36,
+   "pct": 20.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "openai/gpt-oss-safeguard-20b",
+   "name": "OpenAI: gpt-oss-safeguard-20b",
+   "side": "in",
+   "old": 0.075,
+   "new": 0.17,
+   "pct": 126.67
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "openai/gpt-oss-safeguard-20b",
+   "name": "OpenAI: gpt-oss-safeguard-20b",
+   "side": "out",
+   "old": 0.3,
+   "new": 0.36,
+   "pct": 20.0
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "qwen/qwen3.6-27b",
+   "name": "Qwen: Qwen3.6 27B",
+   "side": "in",
+   "old": 0.32,
+   "new": 0.25,
+   "pct": -21.88
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "qwen/qwen3.6-27b",
+   "name": "Qwen: Qwen3.6 27B",
+   "side": "out",
+   "old": 3.2,
+   "new": 2.0,
+   "pct": -37.5
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "reflection/beam-1.0-501b-a23b",
+   "name": "Reflection: Beam 1.0 501B A23B",
+   "side": "in",
+   "old": 0.3,
+   "new": 0.25,
+   "pct": -16.67
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "tencent/hy3",
+   "name": "Tencent: Hy3",
+   "side": "in",
+   "old": 0.0825,
+   "new": 0.132,
+   "pct": 60.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "tencent/hy3",
+   "name": "Tencent: Hy3",
+   "side": "out",
+   "old": 0.33,
+   "new": 0.528,
+   "pct": 60.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "tencent/hy4-preview",
+   "name": "Tencent: Hy4 preview",
+   "side": "in",
+   "old": 0.7506,
+   "new": 0.834,
+   "pct": 11.11
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "tencent/hy4-preview",
+   "name": "Tencent: Hy4 preview",
+   "side": "out",
+   "old": 2.2509,
+   "new": 2.501,
+   "pct": 11.11
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "z-ai/glm-5.2",
+   "name": "Z.ai: GLM 5.2",
+   "side": "out",
+   "old": 6.8,
+   "new": 5.8,
+   "pct": -14.71
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "z-ai/glm-5.3-flash",
+   "name": "Z.ai: GLM 5.3 Flash",
+   "side": "in",
+   "old": 0.0356,
+   "new": 0.15,
+   "pct": 321.35
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "z-ai/glm-5.3-flash",
+   "name": "Z.ai: GLM 5.3 Flash",
+   "side": "out",
+   "old": 0.0815,
+   "new": 0.5,
+   "pct": 513.5
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "~deepseek/deepseek-flash-latest",
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "side": "in",
+   "old": 0.036,
+   "new": 0.02,
+   "pct": -44.44
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "~deepseek/deepseek-flash-latest",
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "side": "out",
+   "old": 0.5,
+   "new": 0.2,
+   "pct": -60.0
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "~deepseek/deepseek-pro-latest",
+   "name": "DeepSeek: DeepSeek Pro Latest",
+   "side": "out",
+   "old": 5.0,
+   "new": 4.4,
+   "pct": -12.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "~deepseek/deepseek-v4-flash-latest",
+   "name": "DeepSeek: DeepSeek V4 Flash Latest",
+   "side": "in",
+   "old": 0.04532,
+   "new": 0.0456,
+   "pct": 0.62
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "~deepseek/deepseek-v4-flash-latest",
+   "name": "DeepSeek: DeepSeek V4 Flash Latest",
+   "side": "out",
+   "old": 0.13596,
+   "new": 0.27,
+   "pct": 98.59
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "~google/gemini-pro-latest",
+   "name": "Google: Gemini Pro Latest",
+   "side": "in",
+   "old": 2.0,
+   "new": 4.0,
+   "pct": 100.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "~google/gemini-pro-latest",
+   "name": "Google: Gemini Pro Latest",
+   "side": "out",
+   "old": 10.0,
+   "new": 20.0,
+   "pct": 100.0
+  }
+ ],
+ "impacto": null
+}
