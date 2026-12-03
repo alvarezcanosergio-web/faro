@@ -1,0 +1,338 @@
+{
+ "ts": "2026-12-03T064849",
+ "events": [
+  {
+   "type": "NEW_MODEL",
+   "model": "deepseek/deepseek-v4.1-flash-1017:tee",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+   "in": 0.3,
+   "out": 1.2,
+   "ctx": 1048576
+  },
+  {
+   "type": "NEW_MODEL",
+   "model": "particle-ai/particle-1:free",
+   "name": "Particle AI: Particle-1 (free)",
+   "in": 0.0,
+   "out": 0.0,
+   "ctx": 1048576
+  },
+  {
+   "type": "NEW_MODEL",
+   "model": "recursive/flint-v1.1:free",
+   "name": "Recursive: Flint 1.1 (free)",
+   "in": 0.0,
+   "out": 0.0,
+   "ctx": 262144
+  },
+  {
+   "type": "NEW_MODEL",
+   "model": "z-ai/glm-5.3-flash:tee",
+   "name": "Z.ai: GLM 5.3 Flash (TEE)",
+   "in": 0.08,
+   "out": 0.5,
+   "ctx": 1048576
+  },
+  {
+   "type": "NEW_MODEL",
+   "model": "z-ai/glm-5.4",
+   "name": "Z.ai: GLM 5.4",
+   "in": 1.4,
+   "out": 4.4,
+   "ctx": 1048576
+  },
+  {
+   "type": "NEW_MODEL",
+   "model": "~deepseek/deepseek-flash-latest:tee",
+   "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+   "in": 0.3,
+   "out": 1.2,
+   "ctx": 1048576
+  },
+  {
+   "type": "NEW_MODEL",
+   "model": "~recursive/flint-latest:free",
+   "name": "Recursive: Flint Latest (free)",
+   "in": 0.0,
+   "out": 0.0,
+   "ctx": 262144
+  },
+  {
+   "type": "NEW_MODEL",
+   "model": "~z-ai/glm-flash-latest:tee",
+   "name": "Z.ai: GLM Flash Latest (TEE)",
+   "in": 0.08,
+   "out": 0.5,
+   "ctx": 1048576
+  },
+  {
+   "type": "REMOVED",
+   "model": "inclusionai/ling-3.2-flash",
+   "name": "inclusionAI: Ling 3.2 Flash",
+   "in": 0.3,
+   "out": 0.9
+  },
+  {
+   "type": "REMOVED",
+   "model": "moonshotai/kimi-k2-0905",
+   "name": "MoonshotAI: Kimi K2 0905",
+   "in": 0.6,
+   "out": 2.5
+  },
+  {
+   "type": "REMOVED",
+   "model": "openai/gpt-4-turbo:batch",
+   "name": "OpenAI: GPT-4 Turbo (batch)",
+   "in": 5.0,
+   "out": 15.0
+  },
+  {
+   "type": "REMOVED",
+   "model": "openai/gpt-4.1-nano:batch",
+   "name": "OpenAI: GPT-4.1 Nano (batch)",
+   "in": 0.05,
+   "out": 0.2
+  },
+  {
+   "type": "REMOVED",
+   "model": "openai/o3-mini:batch",
+   "name": "OpenAI: o3 Mini (batch)",
+   "in": 0.55,
+   "out": 2.2
+  },
+  {
+   "type": "REMOVED",
+   "model": "openai/o4-mini:batch",
+   "name": "OpenAI: o4 Mini (batch)",
+   "in": 0.55,
+   "out": 2.2
+  },
+  {
+   "type": "REMOVED",
+   "model": "recursive/flint-v1.0:free",
+   "name": "Recursive: Flint (free)",
+   "in": 0.0,
+   "out": 0.0
+  },
+  {
+   "type": "REMOVED",
+   "model": "stepfun/step-5-preview",
+   "name": "StepFun: Step 5 Preview",
+   "in": 1.0,
+   "out": 2.7
+  },
+  {
+   "type": "REMOVED",
+   "model": "upstage/solar-mini4",
+   "name": "Upstage: Solar Mini 4",
+   "in": 0.05,
+   "out": 0.2
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "deepseek/deepseek-r1-0528",
+   "name": "DeepSeek: R1 0528",
+   "side": "out",
+   "old": 2.18,
+   "new": 2.15,
+   "pct": -1.38
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "deepseek/deepseek-v4-flash",
+   "name": "DeepSeek: DeepSeek V4 Flash 0423",
+   "side": "in",
+   "old": 0.12,
+   "new": 0.09,
+   "pct": -25.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "deepseek/deepseek-v4-flash",
+   "name": "DeepSeek: DeepSeek V4 Flash 0423",
+   "side": "out",
+   "old": 0.17,
+   "new": 0.18,
+   "pct": 5.88
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "deepseek/deepseek-v4-flash-0731",
+   "name": "DeepSeek: DeepSeek V4 Flash 0731",
+   "side": "in",
+   "old": 0.0456,
+   "new": 0.13,
+   "pct": 185.09
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "deepseek/deepseek-v4-flash-0731",
+   "name": "DeepSeek: DeepSeek V4 Flash 0731",
+   "side": "out",
+   "old": 0.27,
+   "new": 0.23,
+   "pct": -14.81
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "side": "in",
+   "old": 0.75386,
+   "new": 0.888188,
+   "pct": 17.82
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "deepseek/deepseek-v4-pro-0813",
+   "name": "DeepSeek: DeepSeek V4 Pro 0813",
+   "side": "in",
+   "old": 0.111,
+   "new": 0.2475,
+   "pct": 122.97
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "deepseek/deepseek-v4-pro-0813",
+   "name": "DeepSeek: DeepSeek V4 Pro 0813",
+   "side": "out",
+   "old": 4.3,
+   "new": 4.4,
+   "pct": 2.33
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "deepseek/deepseek-v4.1-flash",
+   "name": "DeepSeek: DeepSeek V4.1 Flash",
+   "side": "out",
+   "old": 0.567,
+   "new": 0.48,
+   "pct": -15.34
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "side": "in",
+   "old": 0.0765,
+   "new": 0.09,
+   "pct": 17.65
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "side": "out",
+   "old": 0.255,
+   "new": 0.3,
+   "pct": 17.65
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "meta/muse-glimmer-30b",
+   "name": "Meta: Muse Glimmer 30B",
+   "side": "in",
+   "old": 0.3,
+   "new": 0.25,
+   "pct": -16.67
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "meta/muse-glimmer-30b",
+   "name": "Meta: Muse Glimmer 30B",
+   "side": "out",
+   "old": 1.2,
+   "new": 1.1,
+   "pct": -8.33
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "moonshotai/kimi-k2.5",
+   "name": "MoonshotAI: Kimi K2.5",
+   "side": "in",
+   "old": 0.6,
+   "new": 0.5,
+   "pct": -16.67
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "moonshotai/kimi-k2.5",
+   "name": "MoonshotAI: Kimi K2.5",
+   "side": "out",
+   "old": 3.0,
+   "new": 2.5,
+   "pct": -16.67
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "qwen/qwen3.6-35b-a3b",
+   "name": "Qwen: Qwen3.6 35B A3B",
+   "side": "in",
+   "old": 0.1,
+   "new": 0.116,
+   "pct": 16.0
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "qwen/qwen3.6-35b-a3b",
+   "name": "Qwen: Qwen3.6 35B A3B",
+   "side": "out",
+   "old": 0.89,
+   "new": 0.867,
+   "pct": -2.58
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "xiaomi/mimo-v2.6-flash-mopd",
+   "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+   "side": "in",
+   "old": 0.5,
+   "new": 0.25,
+   "pct": -50.0
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "xiaomi/mimo-v2.6-flash-mopd",
+   "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+   "side": "out",
+   "old": 1.0,
+   "new": 0.5,
+   "pct": -50.0
+  },
+  {
+   "type": "CONTEXT_CHANGE",
+   "model": "z-ai/glm-4.7",
+   "name": "Z.ai: GLM 4.7",
+   "old": 204800,
+   "new": 202752
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "~deepseek/deepseek-pro-latest",
+   "name": "DeepSeek: DeepSeek Pro Latest",
+   "side": "in",
+   "old": 0.0999,
+   "new": 0.2475,
+   "pct": 147.75
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "~z-ai/glm-latest",
+   "name": "Z.ai: GLM Latest",
+   "side": "in",
+   "old": 0.0698,
+   "new": 1.2,
+   "pct": 1619.2
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "~z-ai/glm-latest",
+   "name": "Z.ai: GLM Latest",
+   "side": "out",
+   "old": 1.32,
+   "new": 4.0,
+   "pct": 203.03
+  }
+ ],
+ "impacto": null
+}
