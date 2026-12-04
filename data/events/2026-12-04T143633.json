@@ -1,0 +1,223 @@
+{
+ "ts": "2026-12-04T143633",
+ "events": [
+  {
+   "type": "NEW_MODEL",
+   "model": "minimax/minimax-m4",
+   "name": "MiniMax: MiniMax M4",
+   "in": 0.8,
+   "out": 3.1,
+   "ctx": 1000000
+  },
+  {
+   "type": "NEW_MODEL",
+   "model": "qwen/qwen4-35b-a3b",
+   "name": "Qwen: Qwen4 35B A3B",
+   "in": 0.06,
+   "out": 0.36,
+   "ctx": 1048576
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "deepseek/deepseek-v3.2",
+   "name": "DeepSeek: DeepSeek V3.2",
+   "side": "out",
+   "old": 0.38,
+   "new": 0.8,
+   "pct": 110.53
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "deepseek/deepseek-v4-flash-0731",
+   "name": "DeepSeek: DeepSeek V4 Flash 0731",
+   "side": "in",
+   "old": 0.13,
+   "new": 0.0458,
+   "pct": -64.77
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "deepseek/deepseek-v4-flash-0731",
+   "name": "DeepSeek: DeepSeek V4 Flash 0731",
+   "side": "out",
+   "old": 0.23,
+   "new": 0.27,
+   "pct": 17.39
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "side": "in",
+   "old": 0.888188,
+   "new": 0.85866,
+   "pct": -3.32
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "side": "out",
+   "old": 1.5082,
+   "new": 1.5217,
+   "pct": 0.9
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "deepseek/deepseek-v4-pro-0813",
+   "name": "DeepSeek: DeepSeek V4 Pro 0813",
+   "side": "in",
+   "old": 0.2475,
+   "new": 0.2245,
+   "pct": -9.29
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "deepseek/deepseek-v4.1-flash",
+   "name": "DeepSeek: DeepSeek V4.1 Flash",
+   "side": "in",
+   "old": 0.051,
+   "new": 0.0503,
+   "pct": -1.37
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "inclusionai/ling-3.1-flash",
+   "name": "inclusionAI: Ling 3.1 Flash",
+   "side": "in",
+   "old": 0.075,
+   "new": 0.3,
+   "pct": 300.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "inclusionai/ling-3.1-flash",
+   "name": "inclusionAI: Ling 3.1 Flash",
+   "side": "out",
+   "old": 0.225,
+   "new": 0.9,
+   "pct": 300.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "meta/muse-glimmer-30b",
+   "name": "Meta: Muse Glimmer 30B",
+   "side": "in",
+   "old": 0.25,
+   "new": 0.3,
+   "pct": 20.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "meta/muse-glimmer-30b",
+   "name": "Meta: Muse Glimmer 30B",
+   "side": "out",
+   "old": 1.1,
+   "new": 1.2,
+   "pct": 9.09
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "nvidia/nemotron-3.5-lightning",
+   "name": "NVIDIA: Nemotron 3.5 Lightning",
+   "side": "in",
+   "old": 0.05,
+   "new": 0.06,
+   "pct": 20.0
+  },
+  {
+   "type": "CONTEXT_CHANGE",
+   "model": "nvidia/nemotron-3.5-lightning",
+   "name": "NVIDIA: Nemotron 3.5 Lightning",
+   "old": 1048576,
+   "new": 262144
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "qwen/qwen3.6-35b-a3b",
+   "name": "Qwen: Qwen3.6 35B A3B",
+   "side": "in",
+   "old": 0.116,
+   "new": 0.117,
+   "pct": 0.86
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "qwen/qwen3.6-35b-a3b",
+   "name": "Qwen: Qwen3.6 35B A3B",
+   "side": "out",
+   "old": 0.867,
+   "new": 0.875,
+   "pct": 0.92
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "reflection/beam-1.0-501b-a23b",
+   "name": "Reflection: Beam 1.0 501B A23B",
+   "side": "in",
+   "old": 0.25,
+   "new": 0.3,
+   "pct": 20.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "ricursiveai/ripple-65b-preview",
+   "name": "Ricursive: Ripple 65B Preview",
+   "side": "in",
+   "old": 0.1,
+   "new": 0.2,
+   "pct": 100.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "ricursiveai/ripple-65b-preview",
+   "name": "Ricursive: Ripple 65B Preview",
+   "side": "out",
+   "old": 0.3,
+   "new": 0.6,
+   "pct": 100.0
+  },
+  {
+   "type": "CONTEXT_CHANGE",
+   "model": "ricursiveai/ripple-65b-preview",
+   "name": "Ricursive: Ripple 65B Preview",
+   "old": 1048576,
+   "new": 131072
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "sakana/sakana-namazu",
+   "name": "Sakana: Sakana Namazu",
+   "side": "in",
+   "old": 0.95,
+   "new": 1.9,
+   "pct": 100.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "sakana/sakana-namazu",
+   "name": "Sakana: Sakana Namazu",
+   "side": "out",
+   "old": 4.0,
+   "new": 6.0,
+   "pct": 50.0
+  },
+  {
+   "type": "CONTEXT_CHANGE",
+   "model": "stepfun/step-5",
+   "name": "StepFun: Step 5",
+   "old": 1000000,
+   "new": 1048576
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "~deepseek/deepseek-pro-latest",
+   "name": "DeepSeek: DeepSeek Pro Latest",
+   "side": "in",
+   "old": 0.2475,
+   "new": 0.2245,
+   "pct": -9.29
+  }
+ ],
+ "impacto": null
+}
