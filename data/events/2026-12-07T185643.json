@@ -1,0 +1,218 @@
+{
+ "ts": "2026-12-07T185643",
+ "events": [
+  {
+   "type": "NEW_MODEL",
+   "model": "baidu/ernie-5.5-flash-preview",
+   "name": "Baidu: ERNIE-5.5-Flash-Preview",
+   "in": 0.28,
+   "out": 1.13,
+   "ctx": 1024000
+  },
+  {
+   "type": "NEW_MODEL",
+   "model": "inclusionai/ling-3.2-flash",
+   "name": "inclusionAI: Ling 3.2 Flash",
+   "in": 0.3,
+   "out": 0.9,
+   "ctx": 262144
+  },
+  {
+   "type": "REMOVED",
+   "model": "baidu/ernie-5.5-flash-preview:free",
+   "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+   "in": 0.0,
+   "out": 0.0
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "side": "in",
+   "old": 0.89,
+   "new": 0.72684,
+   "pct": -18.33
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "side": "out",
+   "old": 1.5069,
+   "new": 1.5146,
+   "pct": 0.51
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "deepseek/deepseek-v4-pro-0813",
+   "name": "DeepSeek: DeepSeek V4 Pro 0813",
+   "side": "in",
+   "old": 0.1307,
+   "new": 0.1259,
+   "pct": -3.67
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "google/gemma-3-27b-it",
+   "name": "Google: Gemma 3 27B",
+   "side": "out",
+   "old": 0.45,
+   "new": 0.16,
+   "pct": -64.44
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "side": "in",
+   "old": 0.0675,
+   "new": 0.09,
+   "pct": 33.33
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "side": "out",
+   "old": 0.225,
+   "new": 0.27,
+   "pct": 20.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "inclusionai/lingsante-3.1-air-vl",
+   "name": "inclusionAI: LingSante 3.1 Air VL",
+   "side": "in",
+   "old": 0.06,
+   "new": 0.12,
+   "pct": 100.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "inclusionai/lingsante-3.1-air-vl",
+   "name": "inclusionAI: LingSante 3.1 Air VL",
+   "side": "out",
+   "old": 0.18,
+   "new": 0.36,
+   "pct": 100.0
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "name": "NVIDIA: Nemotron 3 Ultra",
+   "side": "in",
+   "old": 0.5,
+   "new": 0.25,
+   "pct": -50.0
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "name": "NVIDIA: Nemotron 3 Ultra",
+   "side": "out",
+   "old": 2.15,
+   "new": 2.0,
+   "pct": -6.98
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "qwen/qwen3.6-27b",
+   "name": "Qwen: Qwen3.6 27B",
+   "side": "out",
+   "old": 2.0,
+   "new": 2.43,
+   "pct": 21.5
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "qwen/qwen3.6-35b-a3b",
+   "name": "Qwen: Qwen3.6 35B A3B",
+   "side": "in",
+   "old": 0.12,
+   "new": 0.117,
+   "pct": -2.5
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "qwen/qwen3.6-35b-a3b",
+   "name": "Qwen: Qwen3.6 35B A3B",
+   "side": "out",
+   "old": 0.9,
+   "new": 0.878,
+   "pct": -2.44
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "tencent/hy3",
+   "name": "Tencent: Hy3",
+   "side": "in",
+   "old": 0.132,
+   "new": 0.0825,
+   "pct": -37.5
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "tencent/hy3",
+   "name": "Tencent: Hy3",
+   "side": "out",
+   "old": 0.528,
+   "new": 0.33,
+   "pct": -37.5
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "xiaomi/mimo-v2.6-flash-mopd",
+   "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+   "side": "in",
+   "old": 0.25,
+   "new": 0.5,
+   "pct": 100.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "xiaomi/mimo-v2.6-flash-mopd",
+   "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+   "side": "out",
+   "old": 0.5,
+   "new": 1.0,
+   "pct": 100.0
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "z-ai/glm-5.3-flash",
+   "name": "Z.ai: GLM 5.3 Flash",
+   "side": "in",
+   "old": 0.15,
+   "new": 0.0356,
+   "pct": -76.27
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "z-ai/glm-5.3-flash",
+   "name": "Z.ai: GLM 5.3 Flash",
+   "side": "out",
+   "old": 0.5,
+   "new": 0.0784,
+   "pct": -84.32
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "~deepseek/deepseek-pro-latest",
+   "name": "DeepSeek: DeepSeek Pro Latest",
+   "side": "in",
+   "old": 0.1307,
+   "new": 0.1259,
+   "pct": -3.67
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "~z-ai/glm-flash-latest",
+   "name": "Z.ai: GLM Flash Latest",
+   "side": "out",
+   "old": 0.0815,
+   "new": 0.0784,
+   "pct": -3.8
+  }
+ ],
+ "impacto": null
+}
