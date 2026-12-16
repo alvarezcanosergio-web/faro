@@ -1,0 +1,228 @@
+{
+ "ts": "2026-12-16T165735",
+ "events": [
+  {
+   "type": "NEW_MODEL",
+   "model": "meta/muse-ember-1.1",
+   "name": "Meta: Muse Ember 1.1",
+   "in": 0.07,
+   "out": 0.35,
+   "ctx": 1048576
+  },
+  {
+   "type": "REMOVED",
+   "model": "meta/muse-ember-1.1:free",
+   "name": "Meta: Muse Ember 1.1 (free)",
+   "in": 0.0,
+   "out": 0.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "side": "in",
+   "old": 0.57136,
+   "new": 0.82655,
+   "pct": 44.66
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "side": "out",
+   "old": 1.5451,
+   "new": 1.5369,
+   "pct": -0.53
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "deepseek/deepseek-v4-pro-0813",
+   "name": "DeepSeek: DeepSeek V4 Pro 0813",
+   "side": "in",
+   "old": 1.32,
+   "new": 0.66,
+   "pct": -50.0
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "deepseek/deepseek-v4-pro-0813",
+   "name": "DeepSeek: DeepSeek V4 Pro 0813",
+   "side": "out",
+   "old": 3.96,
+   "new": 1.98,
+   "pct": -50.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "side": "in",
+   "old": 0.036,
+   "new": 0.045,
+   "pct": 25.0
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "side": "out",
+   "old": 0.5,
+   "new": 0.25,
+   "pct": -50.0
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "side": "in",
+   "old": 0.3,
+   "new": 0.15,
+   "pct": -50.0
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "side": "out",
+   "old": 1.2,
+   "new": 0.6,
+   "pct": -50.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "side": "in",
+   "old": 0.0765,
+   "new": 0.09,
+   "pct": 17.65
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "side": "out",
+   "old": 0.2295,
+   "new": 0.27,
+   "pct": 17.65
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "minimax/minimax-m3.1-flash",
+   "name": "MiniMax: MiniMax M3.1 Flash",
+   "side": "in",
+   "old": 0.15,
+   "new": 0.075,
+   "pct": -50.0
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "minimax/minimax-m3.1-flash",
+   "name": "MiniMax: MiniMax M3.1 Flash",
+   "side": "out",
+   "old": 0.6,
+   "new": 0.3,
+   "pct": -50.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "qwen/qwen3-next-80b-a3b-instruct",
+   "name": "Qwen: Qwen3 Next 80B A3B Instruct",
+   "side": "in",
+   "old": 0.09,
+   "new": 0.1,
+   "pct": 11.11
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "qwen/qwen3-vl-235b-a22b-instruct",
+   "name": "Qwen: Qwen3 VL 235B A22B Instruct",
+   "side": "in",
+   "old": 0.2,
+   "new": 0.21,
+   "pct": 5.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "qwen/qwen3-vl-235b-a22b-instruct",
+   "name": "Qwen: Qwen3 VL 235B A22B Instruct",
+   "side": "out",
+   "old": 0.88,
+   "new": 1.9,
+   "pct": 115.91
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "qwen/qwen3.5-35b-a3b",
+   "name": "Qwen: Qwen3.5-35B-A3B",
+   "side": "in",
+   "old": 0.15,
+   "new": 0.065,
+   "pct": -56.67
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "qwen/qwen3.5-35b-a3b",
+   "name": "Qwen: Qwen3.5-35B-A3B",
+   "side": "out",
+   "old": 1.0,
+   "new": 0.75,
+   "pct": -25.0
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "side": "in",
+   "old": 0.071,
+   "new": 0.085,
+   "pct": 19.72
+  },
+  {
+   "type": "PRICE_UP",
+   "model": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "side": "out",
+   "old": 0.104,
+   "new": 0.125,
+   "pct": 20.19
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "~deepseek/deepseek-flash-latest",
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "side": "in",
+   "old": 0.3,
+   "new": 0.15,
+   "pct": -50.0
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "~deepseek/deepseek-flash-latest",
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "side": "out",
+   "old": 1.2,
+   "new": 0.6,
+   "pct": -50.0
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "~deepseek/deepseek-pro-latest",
+   "name": "DeepSeek: DeepSeek Pro Latest",
+   "side": "in",
+   "old": 1.32,
+   "new": 0.66,
+   "pct": -50.0
+  },
+  {
+   "type": "PRICE_DOWN",
+   "model": "~deepseek/deepseek-pro-latest",
+   "name": "DeepSeek: DeepSeek Pro Latest",
+   "side": "out",
+   "old": 3.96,
+   "new": 1.98,
+   "pct": -50.0
+  }
+ ],
+ "impacto": null
+}
